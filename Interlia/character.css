@@ -1,0 +1,98 @@
+:root {
+  --bg-image: url("images/character-background.png"); /* Change this path to replace background */
+  --bg-color: #0b0f14; /* Fallback color if image not found */
+  --text: #000000;
+  --muted: #a5b3c5;
+  --accent: #a07bff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-color) no-repeat center center fixed;
+  background-image: var(--bg-image);
+  background-size: cover;
+  color: var(--text);
+}
+
+.char-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+.char-header a {
+  color: var(--text);
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.char-header a.active {
+  color: var(--accent);
+}
+
+.char-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.char-image {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.char-image img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.char-info {
+  flex: 1 1 50%;
+}
+
+.char-label {
+  font-size: 1rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.char-name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  margin: 0.2rem 0 1rem;
+  color: var(--accent);
+}
+
+.char-quote {
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.char-desc {
+  margin-bottom: 1rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+/* Container for the image */
+.char-image {
+  width: 100%;           /* responsive width */
+  max-width: 300px;      /* optional max size */
+  aspect-ratio: 1 / 1;   /* always a square */
+  overflow: hidden;      /* hide overflow */
+  border-radius: 12px;   /* optional rounded corners */
+  margin: 0 auto;        /* center in card */
+}
+
+/* The image itself */
+.char-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* fill square, crop excess */
+  display: block;
+}
